@@ -125,6 +125,44 @@ const PROJECTS = [
     ],
   },
   {
+    title: 'Casa',
+    kind: { es: 'Agente de IA · Hackathon en equipo', en: 'AI agent · Team hackathon' },
+    year: '2026',
+    badge: { es: 'Open Agent Hackathon 2026', en: 'Open Agent Hackathon 2026' },
+    status: { es: 'Resultados el 6 de noviembre', en: 'Results on 6 November' },
+    shot: 'mark',
+    markIcon: 'Git',
+    tint: 'rgba(16, 185, 129, 0.45)',
+    desc: {
+      es: 'Agente que revisa un anuncio de alquiler en España antes de pagar la fianza. Un piso anunciado con 72 m² puede tener 56 según el Catastro, y muchos inquilinos lo descubren demasiado tarde. Construido en 6 días junto a Juna Han y Ayoub Arramdani.',
+      en: 'An agent that checks a rental listing in Spain before you pay the deposit. A flat listed as 72 m² can be 56 according to Catastro, and many renters find out too late. Built in 6 days with Juna Han and Ayoub Arramdani.',
+    },
+    features: {
+      es: [
+        'Compara la superficie con el Catastro',
+        'Contrasta el precio con el índice de referencia oficial mediante Zetaris',
+        'Revisa fianza y gastos según la ley',
+        'Detecta señales de estafa',
+        'Mi parte: API, despliegue y lectura de contratos en PDF',
+      ],
+      en: [
+        'Compares the listed size with Catastro',
+        'Checks the price against the official reference index via Zetaris',
+        'Checks deposit and fees against the law',
+        'Looks for signs of a scam',
+        'My part: API, deployment and reading contract PDFs',
+      ],
+    },
+    tags: ['AI Agents', 'API', 'PDF', 'Zetaris'],
+    links: [
+      { label: { es: 'Ver repositorio', en: 'View repository' }, url: 'https://lnkd.in/eAAgXutJ' },
+      {
+        label: { es: 'Publicación en LinkedIn', en: 'LinkedIn post' },
+        url: 'https://www.linkedin.com/feed/update/urn:li:activity:7521607706739130368/',
+      },
+    ],
+  },
+  {
     title: 'Byte Store',
     kind: { es: 'Web fullstack', en: 'Full stack web' },
     year: '2026',
