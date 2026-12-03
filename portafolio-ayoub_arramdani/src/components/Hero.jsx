@@ -8,14 +8,24 @@ import { GITHUB, LINKEDIN } from '../config'
 const BADGES = ['React', 'Node.js', 'React Native', 'PostgreSQL']
 
 const ROLES = {
-  es: ['Full Stack Developer', 'React & React Native', 'Node.js · Express · Prisma', 'Técnico Superior en DAM'],
-  en: ['Full Stack Developer', 'React & React Native', 'Node.js · Express · Prisma', 'Multiplatform App Dev (DAM)'],
+  es: [
+    'Full Stack Developer',
+    'React · .NET · Node.js',
+    'Técnico Superior en DAM · Cursando DAW',
+    'Máster en Ciberseguridad (Prometeo)',
+  ],
+  en: [
+    'Full Stack Developer',
+    'React · .NET · Node.js',
+    'DAM Graduate · Studying DAW',
+    "Master's in Cybersecurity (Prometeo)",
+  ],
 }
 
 const HIGHLIGHTS = [
-  { value: 'DAM', label: { es: 'Titulación oficial', en: 'Official degree' } },
+  { value: 'DAM + DAW', label: { es: 'Titulado + en curso', en: 'Graduate + in progress' } },
   { value: { es: '5 meses', en: '5 months' }, label: { es: 'Prácticas en Mercanza', en: 'Internship at Mercanza' } },
-  { value: '20+', label: { es: 'Endpoints en GoFight', en: 'Endpoints in GoFight' } },
+  { value: 'Ciberseguridad', label: { es: 'Máster en Prometeo', en: "Master's at Prometeo" } },
 ]
 
 /** Rota la lista de roles con un fundido suave. */
@@ -68,8 +78,8 @@ function Hero() {
 
         <p className="hero__text">
           {t({
-            es: 'Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) especializado en Full Stack. Construyo aplicaciones web y móviles completas con React, Node.js y bases de datos relacionales, cuidando tanto la interfaz como la API que hay detrás.',
-            en: 'Multiplatform Application Development (DAM) graduate specialized in Full Stack. I build complete web and mobile applications with React, Node.js and relational databases, caring as much about the interface as about the API behind it.',
+            es: 'Técnico Superior en DAM y Máster Full Stack, cursando actualmente DAW y el Máster en Ciberseguridad en Prometeo. Construyo aplicaciones web y móviles completas con React, .NET, Node.js y bases de datos relacionales, cuidando tanto la interfaz como la seguridad de la API.',
+            en: "DAM graduate and Full Stack Master, currently studying DAW and a Master's in Cybersecurity at Prometeo. I build complete web and mobile applications with React, .NET, Node.js and relational databases, caring about both the interface and API security.",
           })}
         </p>
 

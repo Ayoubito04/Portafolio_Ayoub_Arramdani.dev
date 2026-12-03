@@ -6,6 +6,7 @@ import Marquee from './components/Marquee.jsx'
 import About from './components/About.jsx'
 import Services from './components/Services.jsx'
 import Experience from './components/Experience.jsx'
+import Education from './components/Education.jsx'
 import TechStack from './components/TechStack.jsx'
 import Projects from './components/Projects.jsx'
 import Contact from './components/Contact.jsx'
@@ -24,6 +25,7 @@ function App() {
         <About />
         <Services />
         <Experience />
+        <Education />
         <TechStack />
         <Projects />
         <Contact />

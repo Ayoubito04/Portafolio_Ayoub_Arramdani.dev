@@ -8,6 +8,7 @@ const LINKS = [
   { href: '#sobre-mi', label: { es: 'Sobre mí', en: 'About' } },
   { href: '#habilidades', label: { es: 'Habilidades', en: 'Skills' } },
   { href: '#experiencia', label: { es: 'Experiencia', en: 'Experience' } },
+  { href: '#formacion', label: { es: 'Formación', en: 'Education' } },
   { href: '#tecnologias', label: { es: 'Tecnologías', en: 'Tech stack' } },
   { href: '#proyectos', label: { es: 'Proyectos', en: 'Projects' } },
   { href: '#contacto', label: { es: 'Contacto', en: 'Contact' } },

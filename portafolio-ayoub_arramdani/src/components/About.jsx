@@ -5,14 +5,24 @@ import useSpotlight from '../hooks/useSpotlight'
 
 const STATS = [
   { value: '2+', label: { es: 'Años formándome', en: 'Years of training' } },
-  { value: '3', label: { es: 'Proyectos fullstack', en: 'Full stack projects' } },
-  { value: '36', label: { es: 'Aptitudes en LinkedIn', en: 'Skills on LinkedIn' } },
+  { value: '5', label: { es: 'Proyectos destacados', en: 'Featured projects' } },
+  { value: '4', label: { es: 'Grados y másteres', en: "Degrees & master's" } },
 ]
 
 const FACTS = [
   {
-    term: { es: 'Formación', en: 'Education' },
-    desc: { es: 'DAM + Máster Full Stack en thePower', en: 'DAM + Full Stack Master at thePower' },
+    term: { es: 'Titulado', en: 'Graduated' },
+    desc: {
+      es: 'DAM + Máster Desarrollo Web Full Stack (Prometeo)',
+      en: 'DAM + Full Stack Web Master (Prometeo)',
+    },
+  },
+  {
+    term: { es: 'Cursando', en: 'Studying now' },
+    desc: {
+      es: 'DAW + Máster en Ciberseguridad en Prometeo',
+      en: 'DAW + Cybersecurity Master at Prometeo',
+    },
   },
   {
     term: { es: 'Ubicación', en: 'Location' },
@@ -28,36 +38,36 @@ const PARAGRAPHS = {
   es: (
     <>
       <p className="about__lead">
-        Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con las prácticas profesionales
-        finalizadas y la titulación oficial obtenida. Combino el ciclo DAM con una especialización intensiva en
-        Desarrollo Web Full Stack en thePower.
+        Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y Máster en Desarrollo Web Full Stack.
+        Actualmente amplío mi perfil cursando <strong>Desarrollo de Aplicaciones Web (DAW)</strong> y el{' '}
+        <strong>Máster en Ciberseguridad</strong> en Prometeo (thePower).
       </p>
       <p>
-        Mi proyecto más reciente es <strong>GoFight</strong>, una app Android de fitness para boxeo con gamificación
-        (rachas tipo Duolingo), panel de administración y una API REST con más de 20 endpoints protegidos, con
-        arquitectura cliente-servidor sobre PostgreSQL y Prisma ORM.
+        Cuento con experiencia profesional desarrollando en <strong>.NET, React y SQL Server</strong> en Mercanza, y
+        he construido proyectos propios y en equipo como <strong>GoFight</strong>, <strong>Byte Store</strong> o el
+        agente de IA <strong>Casa</strong>, cuidando la arquitectura, la seguridad y el despliegue.
       </p>
       <p>
-        Stack principal: React · React Native · Node.js · Express · PostgreSQL · Prisma ORM · Java · MySQL · JWT ·
-        Cloudinary. Busco incorporarme a una empresa donde seguir creciendo como desarrollador Full Stack.
+        Stack principal: React · React Native · Node.js · Express · .NET · PostgreSQL · Prisma ORM · Java · Docker ·
+        JWT. Busco incorporarme a una empresa donde aportar valor desde el primer día y seguir creciendo.
       </p>
     </>
   ),
   en: (
     <>
       <p className="about__lead">
-        Multiplatform Application Development (DAM) graduate, with my professional internship completed and the
-        official degree obtained. I combine the DAM program with an intensive specialization in Full Stack Web
-        Development at thePower.
+        Multiplatform Application Development (DAM) graduate with a Master&apos;s in Full Stack Web Development. I am
+        currently expanding my profile by studying <strong>Web Application Development (DAW)</strong> and a{' '}
+        <strong>Master&apos;s in Cybersecurity</strong> at Prometeo (thePower).
       </p>
       <p>
-        My most recent project is <strong>GoFight</strong>, an Android fitness app for boxing with gamification
-        (Duolingo-style streaks), an admin panel and a REST API with more than 20 protected endpoints, built on a
-        client-server architecture over PostgreSQL and Prisma ORM.
+        I have professional experience building with <strong>.NET, React and SQL Server</strong> at Mercanza, alongside
+        solo and team projects like <strong>GoFight</strong>, <strong>Byte Store</strong> and the AI agent{' '}
+        <strong>Casa</strong>, paying close attention to architecture, security and deployment.
       </p>
       <p>
-        Main stack: React · React Native · Node.js · Express · PostgreSQL · Prisma ORM · Java · MySQL · JWT ·
-        Cloudinary. I&apos;m looking to join a company where I can keep growing as a Full Stack developer.
+        Main stack: React · React Native · Node.js · Express · .NET · PostgreSQL · Prisma ORM · Java · Docker · JWT.
+        I&apos;m looking to join a company where I can bring value from day one and keep growing.
       </p>
     </>
   ),

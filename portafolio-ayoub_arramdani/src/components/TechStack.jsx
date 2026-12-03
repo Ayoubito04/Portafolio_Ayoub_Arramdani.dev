@@ -138,7 +138,7 @@ function TechStack() {
   return (
     <section id="tecnologias" className="tech-stack">
       <SectionHeading
-        index="04"
+        index="05"
         title={t({ es: 'Tecnologías', en: 'Tech stack' })}
         subtitle={t({ es: 'Con lo que trabajo a diario', en: 'What I work with every day' })}
       />

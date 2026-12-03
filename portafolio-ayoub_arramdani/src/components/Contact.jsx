@@ -63,7 +63,7 @@ function Contact() {
   return (
     <section id="contacto" className="contact">
       <SectionHeading
-        index="06"
+        index="07"
         title={t({ es: 'Contacto', en: 'Contact' })}
         subtitle={t({ es: 'Hablemos de tu equipo o tu proyecto', en: "Let's talk about your team or your project" })}
       />
